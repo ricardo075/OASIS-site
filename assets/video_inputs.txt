@@ -1,0 +1,11 @@
+file '/mnt/data/ghostwriter_images/context/6814e4f3-c54e-59f2-b930-c7f1d60f385a.jpg'
+duration 2.6
+file '/mnt/data/ghostwriter_images/context/c969b45e-cf06-5998-969d-587a9aa02f2d.jpg'
+duration 2.6
+file '/mnt/data/ghostwriter_images/context/05b7e706-8e5b-5c62-b4d0-14847101cc71.jpg'
+duration 2.6
+file '/mnt/data/ghostwriter_images/context/da974ab4-9e19-560d-9ee0-1804e9160c0c.jpg'
+duration 2.6
+file '/mnt/data/ghostwriter_images/context/2ae30c92-a6c4-5e04-ba55-48ffd4e613c6.jpg'
+duration 2.6
+file '/mnt/data/ghostwriter_images/context/2ae30c92-a6c4-5e04-ba55-48ffd4e613c6.jpg'
